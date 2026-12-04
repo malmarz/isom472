@@ -44,8 +44,8 @@
         <li><a href="#repo-group">4. Repo, group</a></li>
         <li><a href="#repo-individual">5. Repo, individual</a></li>
         <li><a href="#guests">6. Guests</a></li>
-        <li><a href="#peer-review">7. Peer review</a></li>
-        <li><a href="#team-peer-review">8. Team peer review</a></li>
+        <li><a href="#teammate-review">7. Teammate review</a></li>
+        <li><a href="#review-other-teams">8. Review of the other teams</a></li>
         <li><a href="#covered-everything">9. Covered everything</a></li>
         <li><a href="#warnings">10. Warnings</a></li>
       </ol>
@@ -54,7 +54,7 @@
     <h2 id="dates">1. Dates <a class="anchor" href="#dates" aria-label="Link to this section">#</a></h2>
     <ul>
       <li><strong>Final tag and freeze: Thursday 10 December, 11:59 pm.</strong> The tag is <code>phase-6</code>. Your pitch materials in <code>docs/pitch/</code> are due at the same time. Dates in this course can change; any change is announced in General.</li>
-      <li><strong>Demo day: Monday 14 December, 8:00 am, Room 10, Central Library, ground floor.</strong> One session, all five teams. Each team has 5 minutes to pitch and show the product running, then 5 minutes of questions.</li>
+      <li><strong>Demo day: Monday 14 December, 8:00 am, Room 10, Central Library, ground floor.</strong> One session, all five teams. Each team has 5 minutes to pitch and show the product running, then 5 minutes of questions. There are no individual oral questions. The five minutes of questions go to the team and are not marked individually.</li>
     </ul>
 
     <h2 id="pitch-materials">2. Pitch materials <a class="anchor" href="#pitch-materials" aria-label="Link to this section">#</a></h2>
@@ -76,8 +76,8 @@
           <tr><th scope="row">Repo, group</th><td>Group</td><td>10</td><td>Your instructor</td><td>Your repository at the <code>phase-6</code> tag. See <a href="#repo-group">4. Repo, group</a></td></tr>
           <tr><th scope="row">Repo, individual</th><td>Individual</td><td>10</td><td>Your instructor</td><td>Your own work at the <code>phase-6</code> tag. See <a href="#repo-individual">5. Repo, individual</a></td></tr>
           <tr><th scope="row">Guests</th><td>Group</td><td>10</td><td>The guests</td><td>What the guests decide and score on the day</td></tr>
-          <tr><th scope="row">Peer review</th><td>Individual</td><td>5</td><td>Your teammates</td><td>One peer review round</td></tr>
-          <tr><th scope="row">Team peer review</th><td>Group</td><td>2</td><td>The other teams</td><td>Which team made the strongest case for its next stage</td></tr>
+          <tr><th scope="row">Teammate review</th><td>Individual</td><td>5</td><td>Your teammates</td><td>Your teammates&rsquo; ratings of you, in one round</td></tr>
+          <tr><th scope="row">Review of the other teams</th><td>Group</td><td>2</td><td>The other teams</td><td>Which team made the strongest case for its next stage</td></tr>
           <tr><th scope="row">Covered everything</th><td>Group</td><td>3</td><td>Your instructor</td><td>A checklist of three things. Presence only</td></tr>
           <tr><th scope="row"><strong>Total</strong></th><td></td><td><strong>40</strong></td><td></td><td>Group 25, individual 15</td></tr>
         </tbody>
@@ -120,8 +120,8 @@
     </div>
     <p>
       There is no delivery session in Phase 6, so row A has no presentation part. The demo day
-      is marked in sections <a href="#guests">6</a>, <a href="#peer-review">7</a>,
-      <a href="#team-peer-review">8</a> and <a href="#covered-everything">9</a>.
+      is marked in sections <a href="#guests">6</a>, <a href="#teammate-review">7</a>,
+      <a href="#review-other-teams">8</a> and <a href="#covered-everything">9</a>.
     </p>
 
     <h3 id="outside-proposal">Adding a story outside your proposal <a class="anchor" href="#outside-proposal" aria-label="Link to this section">#</a></h3>
@@ -136,8 +136,11 @@
 
     <h2 id="repo-individual">5. Repo, individual (10 points) <a class="anchor" href="#repo-individual" aria-label="Link to this section">#</a></h2>
     <p>
-      This is your own work, read from the repository at the <code>phase-6</code> tag. Only
-      work present at the tag counts. Work after the tag is not marked.
+      This is your own work, read from the repository at the <code>phase-6</code> tag. Your
+      stories and your pitch materials count only if they are merged to <code>main</code> before
+      your team creates or moves the <code>phase-6</code> tag. The tag deadline is Thursday 10
+      December 2026, 11:59 pm. A pull request still open at the tag does not count. Work after
+      the tag is not marked.
     </p>
     <div class="table-wrap">
       <table>
@@ -145,7 +148,7 @@
         <thead><tr><th scope="col">Part</th><th scope="col">Points</th><th scope="col">Meets</th></tr></thead>
         <tbody>
           <tr><th scope="row">Your own stories</th><td>6</td><td>You are Assignee on 2 new stories delivered in this phase. That is 3 points for each story. A story earns its 3 when the Client Lead accepted it, your commits are under your own GitHub account, and each of your pull requests for it has the <code>AI-Assisted:</code> line.</td></tr>
-          <tr><th scope="row">Pitch materials</th><td>4</td><td>Your own commits and pull requests on the pitch materials in <code>docs/pitch/</code> (see <a href="#pitch-materials">2. Pitch materials</a>).</td></tr>
+          <tr><th scope="row">Pitch materials</th><td>4</td><td>What you contributed to the pitch materials in <code>docs/pitch/</code> (see <a href="#pitch-materials">2. Pitch materials</a>) under your own GitHub account. It is judged on what you contributed, not on the number of commits. A trivial commit does not earn the 4. Work written by one member but uploaded under a teammate's account counts for the teammate, not the writer.</td></tr>
         </tbody>
       </table>
     </div>
@@ -158,7 +161,7 @@
     <p>
       The guests are your clients and the other people we invite. On the day they judge whether
       they would back the next stage of each product. They also rate each team on its value,
-      its product and its plan.
+      its product and its plan. Every guest scores every team.
     </p>
     <p>
       Their answers make up your team's guest score. The line is worth 10 points. The guests do
@@ -166,22 +169,22 @@
       the next stage.
     </p>
 
-    <h2 id="peer-review">7. Peer review (5 points, individual) <a class="anchor" href="#peer-review" aria-label="Link to this section">#</a></h2>
+    <h2 id="teammate-review">7. Teammate review (5 points, individual) <a class="anchor" href="#teammate-review" aria-label="Link to this section">#</a></h2>
     <p>
-      One peer review round. It opens on demo day, Monday 14 December, and stays open until
-      8:00 pm that day. Your teammates rate your contribution.
+      One round. It opens on demo day, Monday 14 December, and stays open until 8:00 pm that
+      day. Your teammates rate your contribution. Rate every teammate.
     </p>
     <p>
       Bring your phone to the room, charged. You answer a short evaluation on it during the
       session.
     </p>
-    <blockquote><p>Peer review = 5 &times; (mean rating received &divide; 5)</p></blockquote>
+    <blockquote><p>Teammate review = 5 &times; (mean rating received &divide; 5)</p></blockquote>
     <p>
       Your own rating of yourself is left out. <strong>You must rate your teammates yourself to
-      receive this line at all. If you rate nobody, you get 0.</strong>
+      receive this line at all. If you rate nobody, you get 0 on this line.</strong>
     </p>
 
-    <h2 id="team-peer-review">8. Team peer review (2 points, group) <a class="anchor" href="#team-peer-review" aria-label="Link to this section">#</a></h2>
+    <h2 id="review-other-teams">8. Review of the other teams (2 points, group) <a class="anchor" href="#review-other-teams" aria-label="Link to this section">#</a></h2>
     <p>
       On demo day each student is asked which team made the strongest case for its next stage.
       You cannot choose your own team. Your team's score comes from how many of the other
@@ -194,8 +197,8 @@
       happened. It does not judge quality.
     </p>
     <ol>
-      <li>Your pitch materials are in <code>docs/pitch/</code> by Thursday 10 December, 11:59 pm.</li>
-      <li>The pitch shows the product running live, states the next stage, and states the ask with an amount.</li>
+      <li>Your pitch materials are in <code>docs/pitch/</code>: every item <a href="#pitch-materials">2. Pitch materials</a> lists as required (the recording is optional). They count only if they are merged to <code>main</code> before your team creates or moves the <code>phase-6</code> tag. The tag deadline is Thursday 10 December 2026, 11:59 pm. A pull request still open at the tag does not count.</li>
+      <li>The pitch shows the product working, states the next stage, and states the ask with an amount. Show it live. If your live system fails on the day, your recording is shown in its place and counts.</li>
       <li>The pitch ends inside 5:00.</li>
     </ol>
 
